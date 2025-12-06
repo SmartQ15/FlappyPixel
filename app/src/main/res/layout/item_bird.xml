@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="6dp"
+    android:background="@drawable/bird_item_background"
+    android:padding="12dp">
+
+    <FrameLayout
+        android:id="@+id/birdContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/birdImage"
+                android:layout_width="80dp"
+                android:layout_height="60dp"
+                android:scaleType="centerInside" />
+
+            <TextView
+                android:id="@+id/birdName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bird"
+                android:textColor="@color/white"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/birdPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="💰 100"
+                android:textColor="@color/gold"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- Selected badge -->
+        <View
+            android:id="@+id/selectedBadge"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="top|end"
+            android:background="@drawable/badge_selected"
+            android:visibility="gone" />
+
+    </FrameLayout>
+
+</FrameLayout>
